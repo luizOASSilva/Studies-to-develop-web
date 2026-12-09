@@ -1,9 +1,7 @@
 require('dotenv/config');
 
-// Update with your config settings.
-
 module.exports = {
-  staging: {
+  development: {
     client: 'mysql2',
     connection: {
       database: process.env.DATABASE_NAME,
