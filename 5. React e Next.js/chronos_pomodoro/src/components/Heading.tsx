@@ -1,7 +1,7 @@
 import styles from "./Heading.module.css";
 
 type HeadingProps = {
-  children: HTMLButtonElement | string;
+  children: React.ReactNode;
 };
 
 export default function Heading({ children }: HeadingProps) {
